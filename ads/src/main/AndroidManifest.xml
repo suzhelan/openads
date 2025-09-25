@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!--配置google的ad app id,在聚合广告中 我们通常会选择使用
+        1.gradle插件动态设置meta-data,
+        2.或者反射修改meta-data
+        3.也可以使用PackageManager来动态修改meta-data
+        4.国内的广告sdk通常可以在代码里动态设置..
+        5.我们也可以使用逆向手法反射设置google的ad sdk获取到的app id-->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-1677964246920058~5106685811"/>
+    </application>
+
+</manifest>
